@@ -91,3 +91,13 @@ def check_chat(message_string):
     result = detector.analyze_conversation(message_string) 
     return result
 ```
+
+## Test Set Edge Cases Currently Covered
+- Plain 10-digit integers 
+- Spaced integers `M y n u m b e r i s 9 8 . . .`
+- Number to English phrases `eight five double zero`
+- Obfuscated spacing `S e v e n` 
+- Roman Numerals / Text message shorthands 
+- Regional / Tanglish languages (Tamil, Hindi, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati)
+- Contextual intent (Rejecting numbers, asking for Social Media instead, etc)
+
