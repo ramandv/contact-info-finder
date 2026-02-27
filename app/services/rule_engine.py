@@ -32,8 +32,18 @@ class RuleEngine:
             # Gujarati
             'be': '2', 'tran': '3', 'chha': '6', 'nav': '9',
             
+            # SMS Shorthand
+            'zro': '0', 'zreo': '0', 'on': '1', 'to': '2', 'too': '2', 'tw': '2',
+            'thre': '3', 'thr': '3', 'fre': '4', 'fr': '4', 'fiv': '5', 'fv': '5',
+            'sx': '6', 'svn': '7', 'eght': '8', 'eit': '8', 'nin': '9', 'nn': '9',
+            
+            # Roman Numerals (Lower & Upper)
+            'i': '1', 'ii': '2', 'iii': '3', 'iv': '4', 'v': '5',
+            'vi': '6', 'vii': '7', 'viii': '8', 'ix': '9', 'x': '0',
+
             # Modifiers
-            'double': 'DOUBLE', 'triple': 'TRIPLE'
+            'double': 'DOUBLE', 'dubl': 'DOUBLE', 'dbl': 'DOUBLE',
+            'triple': 'TRIPLE', 'trpl': 'TRIPLE'
         }
 
         self.phone_phrases = [
