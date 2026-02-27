@@ -1,0 +1,155 @@
+Initializing Contact Detector...
+Initialization took 0.0045 seconds.
+--------------------------------------------------
+Evaluating: Direct Phone Number
+Input text: 'Call me on 9876543210 please'
+Inference Time: 6.91 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "9876543210",
+    "call me",
+    "on 9876543210"
+  ]
+}
+--------------------------------------------------
+Evaluating: Spaced Phone Number
+Input text: 'My number is 9 8 7 6 5 4 3 2 1 0'
+Inference Time: 0.20 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "9 8 7 6 5 4 3 2 1 0"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Indirect Digits (naalu moonu onnu)
+Input text: 'naalu moonu onnu anju rendu ettu aaru onpatu onnu zero thaan number'
+Inference Time: 0.20 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "naalu moonu onnu anju rendu ettu aaru onpatu onnu zero"
+  ]
+}
+--------------------------------------------------
+Evaluating: English Indirect Digits (eight five double zero)
+Input text: 'you can reach me at eight five double zero nine four triple one'
+Inference Time: 0.20 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "at eight five double zero nine four triple one"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Phone Phrase
+Input text: 'hi bro whatsapp la pesalam okva'
+Inference Time: 0.14 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "whatsapp la pesalam"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Phone Phrase 2
+Input text: 'number anuppu naan call panren'
+Inference Time: 0.13 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "number anuppu"
+  ]
+}
+--------------------------------------------------
+Evaluating: Social Media Phrase
+Input text: 'insta id kodutha nalla irukkum'
+Inference Time: 0.12 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "insta id"
+  ]
+}
+--------------------------------------------------
+Evaluating: Social Media Keyword
+Input text: 'dm pannunga we can talk'
+Inference Time: 0.12 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "dm pannunga"
+  ]
+}
+--------------------------------------------------
+Evaluating: Classifier Intent (Known Keyword Context)
+Input text: 'share contact detail'
+Inference Time: 8.27 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.81,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Small Talk
+Input text: 'hello how are you? Good morning!'
+Inference Time: 2.02 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Number Usage (Money)
+Input text: 'The price is 1500 rupees okay'
+Inference Time: 1.92 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Time Usage
+Input text: 'Let's meet at 10:30 am'
+Inference Time: 1.72 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: English Indirect Digits (eight five double zero)
+Input text: '8 fiv dubl zero nin four triple onnu'
+Inference Time: 0.19 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "8 fiv dubl zero nin four triple onnu"
+  ]
+}
+--------------------------------------------------
+Average Inference Time: 1.70 ms
+✅ PERFORMANCE REQUIREMENT MET (< 100ms)

@@ -21,8 +21,8 @@ class RuleEngine:
             'sunna': '0', 'okati': '1', 'moodu': '3', 'naalugu': '4', 'nalugu': '4',
             'aidu': '5', 'edu': '7', 'yedu': '7', 'enimidi': '8', 'tommidi': '9',
             # Kannada
-            'sonne': '0', 'ondu': '1', 'eradu': '2', 'mooru': '3', 'naalku': '4',
-            'eelu': '7', 'entu': '8', 'ombattu': '9',
+            'sonne': '0', 'ondu': '1', 'eradu': '2', 'mooru': '3', 'muru': '3', 'naalku': '4', 'nalku': '4',
+            'eelu': '7', 'entu': '8', 'yentu': '8', 'ombattu': '9', 'ombathhu': '9',
             # Malayalam (sharing some with Tamil)
             'poojyam': '0', 'randu': '2', 'moonnu': '3', 'onpathu': '9',
             # Bengali
@@ -32,10 +32,15 @@ class RuleEngine:
             # Gujarati
             'be': '2', 'tran': '3', 'chha': '6', 'nav': '9',
             
+            # Complex Tamil Regional
+            'thonnuthiettu': '98', 'thollayirathiezhuvathiyezhu': '977',
+            'ettnoothi': '8', 'ambathi': '5', 'ennuthu': '8',
+            'thonnu': '9', 'aarayiram': '6',
+            
             # SMS Shorthand
-            'zro': '0', 'zreo': '0', 'on': '1', 'to': '2', 'too': '2', 'tw': '2',
-            'thre': '3', 'thr': '3', 'fre': '4', 'fr': '4', 'fiv': '5', 'fv': '5',
-            'sx': '6', 'svn': '7', 'eght': '8', 'eit': '8', 'nin': '9', 'nn': '9',
+            'zro': '0', 'zreo': '0', 'zer': '0', 'on': '1', 'to': '2', 'too': '2', 'tw': '2', 'te': '2',
+            'thre': '3', 'thr': '3', 'th': '3', 'fre': '4', 'fr': '4', 'fiv': '5', 'fv': '5',
+            'sx': '6', 'si': '6', 'svn': '7', 'sev': '7', 'eght': '8', 'eit': '8', 'eig': '8', 'nin': '9', 'nn': '9',
             
             # Roman Numerals (Lower & Upper)
             'i': '1', 'ii': '2', 'iii': '3', 'iv': '4', 'v': '5',
@@ -89,12 +94,21 @@ class RuleEngine:
         ]
 
     def _normalize_text(self, text):
-        return re.sub(r'\s+', ' ', text.lower()).strip()
+        text = text.lower()
+        # Compress formats like s e v e n to seven. This regex repeatedly removes space between single isolated letters.
+        while re.search(r'(?<![a-z])([a-z])\s+([a-z])(?![a-z])', text):
+            text = re.sub(r'(?<![a-z])([a-z])\s+([a-z])(?![a-z])', r'\1\2', text)
+        return re.sub(r'\s+', ' ', text).strip()
 
     def _detect_indirect_numbers(self, text):
         """
         Detects numbers written in words and returns the original phrase matched.
         """
+        # Remove redacted blocks specifically so sequence isn't broken
+        text = text.replace('[removed]', '')
+        # Remove dots that are trying to break up numbers (e.g. 9.00 -> 900)
+        text = re.sub(r'(?<=\d)\.+(?=\d)', '', text)
+        
         words = text.split()
         matched_phrases = []
         
@@ -104,6 +118,10 @@ class RuleEngine:
         i = 0
         while i < len(words):
             word = re.sub(r'[^a-zA-Z0-9]', '', words[i])
+            if not word:
+                i += 1
+                continue
+                
             if word.isdigit():
                 current_phrase.append(words[i])
                 digit_count += len(word)

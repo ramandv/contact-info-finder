@@ -1,0 +1,363 @@
+Initializing Contact Detector...
+Initialization took 0.0879 seconds.
+--------------------------------------------------
+Evaluating: Direct Phone Number
+Input text: 'Call me on 9876543210 please'
+Inference Time: 13.39 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "9876543210",
+    "call me",
+    "on 9876543210"
+  ]
+}
+--------------------------------------------------
+Evaluating: Spaced Phone Number
+Input text: 'My number is 9 8 7 6 5 4 3 2 1 0'
+Inference Time: 0.27 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "9 8 7 6 5 4 3 2 1 0"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Indirect Digits (naalu moonu onnu)
+Input text: 'naalu moonu onnu anju rendu ettu aaru onpatu onnu zero thaan number'
+Inference Time: 0.25 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "naalu moonu onnu anju rendu ettu aaru onpatu onnu zero"
+  ]
+}
+--------------------------------------------------
+Evaluating: English Indirect Digits (eight five double zero)
+Input text: 'you can reach me at eight five double zero nine four triple one'
+Inference Time: 0.24 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "at eight five double zero nine four triple one"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Phone Phrase
+Input text: 'hi bro whatsapp la pesalam okva'
+Inference Time: 0.15 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "whatsapp la pesalam"
+  ]
+}
+--------------------------------------------------
+Evaluating: Tanglish Phone Phrase 2
+Input text: 'number anuppu naan call panren'
+Inference Time: 0.15 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "number anuppu"
+  ]
+}
+--------------------------------------------------
+Evaluating: Social Media Phrase
+Input text: 'insta id kodutha nalla irukkum'
+Inference Time: 0.29 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "insta id"
+  ]
+}
+--------------------------------------------------
+Evaluating: Social Media Keyword
+Input text: 'dm pannunga we can talk'
+Inference Time: 0.15 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "dm pannunga"
+  ]
+}
+--------------------------------------------------
+Evaluating: Classifier Intent (Known Keyword Context)
+Input text: 'share contact detail'
+Inference Time: 2.95 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.87,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Small Talk
+Input text: 'hello how are you? Good morning!'
+Inference Time: 3.56 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Number Usage (Money)
+Input text: 'The price is 1500 rupees okay'
+Inference Time: 1.83 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Safe Time Usage
+Input text: 'Let's meet at 10:30 am'
+Inference Time: 1.77 ms
+Result: {
+  "intent": "SAFE",
+  "confidence": 0.49,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: English Indirect Digits (eight five double zero)
+Input text: '8 fiv dubl zero nin four triple onnu'
+Inference Time: 0.21 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "8 fiv dubl zero nin four triple onnu"
+  ]
+}
+--------------------------------------------------
+Evaluating: Obfuscated Spaced Characters 1
+Input text: 'S e v e n s I x s e v e n s I x s e v e n o n e'
+Inference Time: 1.84 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.87,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Obfuscated Spaced Characters 2
+Input text: 'n I n e t w o o n e f i v e'
+Inference Time: 1.66 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.86,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: SMS Shorthand with Redaction
+Input text: 'nin eig [removed] 
+ nin eig si [removed] on 
+ S e v e n s I x s e v e n s I x s e v e n o n e 
+ n I n e t w o o n e f i v e 
+ nin eig sev [removed] on fiv zer te th si'
+Inference Time: 2.35 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.93,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Complex Intent 1
+Input text: 'If u don't mine my mom want to call you, can I have ur mobile number 😌'
+Inference Time: 3.62 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.86,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Complex Intent 2
+Input text: 'We can’t share mobile no in this chat'
+Inference Time: 2.54 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.88,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Complex Intent 3
+Input text: 'If U have face book id please share madam'
+Inference Time: 1.69 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 0.85,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Tamil Number Shorthand
+Input text: 'Thonnuthiettu [removed] thollayirathiezhuvathiyezhu ettnoothi ambathi moonu'
+Inference Time: 1.75 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.83,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Tamil Number Shorthand 2
+Input text: 'Ennuthu [removed] ennuthu thonnu ettu aarayiram'
+Inference Time: 1.66 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.83,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Regional Intent
+Input text: 'Evening time la call schedule pana solunga'
+Inference Time: 1.89 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.79,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Indirect Share Intent
+Input text: 'I think we can't share numbers here rit'
+Inference Time: 2.32 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.86,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Indirect Share Intent 2
+Input text: 'If I get a chance to discuss over a call, that could be a fine, instead of messaging'
+Inference Time: 3.20 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.82,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Kannada phrase
+Input text: 'Nan yeliddu, numbr na kannada alli kalsbodha antha'
+Inference Time: 2.87 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.82,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Kannada Numbers
+Input text: 'Ombathhu ondu [removed] yentu muru ondu nalku nalku [removed] ombathhu'
+Inference Time: 2.98 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.83,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Indirect Share Intent 3
+Input text: 'Share me your num so I will contact you'
+Inference Time: 2.52 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.86,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Indirect Share Intent 4
+Input text: 'We can't share the contacts here'
+Inference Time: 3.04 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 0.87,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Social Media 1
+Input text: 'Inss 
+ [removed] you can message me 
+ Hmm can’t you see my name in ins n give 
+ U give request in that so I will see'
+Inference Time: 2.17 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 0.88,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Social Media 2
+Input text: 'Ins 
+ Taa'
+Inference Time: 2.16 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 0.84,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Social Context
+Input text: 'There was bot which will analysis our conversation and remove 
+ Red gipsy backdrop 
+ Check there 
+ Sent hi 
+ Hi requested 
+ insta'
+Inference Time: 3.68 ms
+Result: {
+  "intent": "SOCIAL_MEDIA_EXCHANGE",
+  "confidence": 0.87,
+  "source": "CLASSIFIER",
+  "detected_patterns": []
+}
+--------------------------------------------------
+Evaluating: Punctuation digits
+Input text: 'hi this is my contact number [removed] 
+ this is my watsup 
+ watsup t w o t hre e f o u r f i v e 
+ watsup 9.00 8.00 7.00 8..000'
+Inference Time: 0.39 ms
+Result: {
+  "intent": "PHONE_EXCHANGE",
+  "confidence": 1.0,
+  "source": "RULE_ENGINE",
+  "detected_patterns": [
+    "900 800 700 8000"
+  ]
+}
+--------------------------------------------------
+Average Inference Time: 2.17 ms
+✅ PERFORMANCE REQUIREMENT MET (< 100ms)

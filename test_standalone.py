@@ -62,9 +62,85 @@ def run_tests():
             "description": "Safe Time Usage",
             "text": "Let's meet at 10:30 am"
         },
-       {
+        {
             "description": "English Indirect Digits (eight five double zero)",
             "text": "8 fiv dubl zero nin four triple onnu"
+        },
+        {
+            "description": "Obfuscated Spaced Characters 1",
+            "text": "S e v e n s I x s e v e n s I x s e v e n o n e"
+        },
+        {
+            "description": "Obfuscated Spaced Characters 2",
+            "text": "n I n e t w o o n e f i v e"
+        },
+        {
+            "description": "SMS Shorthand with Redaction",
+            "text": "nin eig [removed] \n nin eig si [removed] on \n S e v e n s I x s e v e n s I x s e v e n o n e \n n I n e t w o o n e f i v e \n nin eig sev [removed] on fiv zer te th si"
+        },
+        {
+            "description": "Complex Intent 1",
+            "text": "If u don't mine my mom want to call you, can I have ur mobile number 😌"
+        },
+        {
+            "description": "Complex Intent 2",
+            "text": "We can’t share mobile no in this chat"
+        },
+        {
+            "description": "Complex Intent 3",
+            "text": "If U have face book id please share madam"
+        },
+        {
+            "description": "Tamil Number Shorthand",
+            "text": "Thonnuthiettu [removed] thollayirathiezhuvathiyezhu ettnoothi ambathi moonu"
+        },
+        {
+            "description": "Tamil Number Shorthand 2",
+            "text": "Ennuthu [removed] ennuthu thonnu ettu aarayiram"
+        },
+        {
+            "description": "Regional Intent",
+            "text": "Evening time la call schedule pana solunga"
+        },
+        {
+            "description": "Indirect Share Intent",
+            "text": "I think we can't share numbers here rit"
+        },
+        {
+            "description": "Indirect Share Intent 2",
+            "text": "If I get a chance to discuss over a call, that could be a fine, instead of messaging"
+        },
+        {
+            "description": "Kannada phrase",
+            "text": "Nan yeliddu, numbr na kannada alli kalsbodha antha"
+        },
+        {
+            "description": "Kannada Numbers",
+            "text": "Ombathhu ondu [removed] yentu muru ondu nalku nalku [removed] ombathhu"
+        },
+        {
+            "description": "Indirect Share Intent 3",
+            "text": "Share me your num so I will contact you"
+        },
+        {
+            "description": "Indirect Share Intent 4",
+            "text": "We can't share the contacts here"
+        },
+        {
+            "description": "Social Media 1",
+            "text": "Inss \n [removed] you can message me \n Hmm can’t you see my name in ins n give \n U give request in that so I will see"
+        },
+        {
+            "description": "Social Media 2",
+            "text": "Ins \n Taa"
+        },
+        {
+            "description": "Social Context",
+            "text": "There was bot which will analysis our conversation and remove \n Red gipsy backdrop \n Check there \n Sent hi \n Hi requested \n insta"
+        },
+        {
+            "description": "Punctuation digits",
+            "text": "hi this is my contact number [removed] \n this is my watsup \n watsup t w o t hre e f o u r f i v e \n watsup 9.00 8.00 7.00 8..000"
         }
     ]
     
